@@ -1,0 +1,222 @@
+[
+    {
+        "Numero": 101,
+        "Observacion": "Pizza grande",
+        "Cliente": {
+          "Nombre": "Ana Torres",
+          "Telefono": "381-444111",
+          "Direccion": "Av. Roca 222",
+          "Referencia": "Depto 3B"
+        },
+        "Estado": "Pendiente"
+    },
+    {
+        "Numero": 102,
+        "Observacion": "Medicamentos",
+        "Cliente": {
+          "Nombre": "Luis Díaz",
+          "Telefono": "381-444222",
+          "Direccion": "Junín 890",
+          "Referencia": "Frente a la plaza"
+        },
+        "Estado": "En_Camino"
+    },
+    {
+        "Numero": 103,
+        "Observacion": "Libros",
+        "Cliente": {
+          "Nombre": "Pedro Sánchez",
+          "Telefono": "381-444333",
+          "Direccion": "Catamarca 567",
+          "Referencia": "Casa azul"
+        },
+        "Estado": "Entregado"
+    },
+    {
+        "Numero": 104,
+        "Observacion": "Comida",
+        "Cliente": {
+          "Nombre": "María Rodríguez",
+          "Telefono": "381-444444",
+          "Direccion": "Av. Corrientes 111",
+          "Referencia": "Casa blanca"
+        },
+        "Estado": "Pendiente"
+    },
+    {
+        "Numero": 105,
+        "Observacion": "Ropa",
+        "Cliente": {
+          "Nombre": "Jorge Martín",
+          "Telefono": "381-444555",
+          "Direccion": "Av. Rivadavia 333",
+          "Referencia": "Depto 2A"
+        },
+        "Estado": "En_Camino"
+    },
+    {
+        "Numero": 106,
+        "Observacion": "Pava Electrica",
+        "Cliente": {
+          "Nombre": "Sofía Fernández",
+          "Telefono": "381-444666",
+          "Direccion": "Av. Córdoba 444",
+          "Referencia": "Casa roja"
+        },
+        "Estado": "Entregado"
+    },
+    {
+        "Numero": 107,
+        "Observacion": "Juguetes",
+        "Cliente": {
+          "Nombre": "Luis Fernández",
+          "Telefono": "381-444777",
+          "Direccion": "Av. Corrientes 555",
+          "Referencia": "Casa verde"
+        },
+        "Estado": "Pendiente"
+    },
+    {
+        "Numero": 108,
+        "Observacion": "Hogar",
+        "Cliente": {
+          "Nombre": "María López",
+          "Telefono": "381-444888",
+          "Direccion": "Av. Rivadavia 666",
+          "Referencia": "Depto 1B"
+        },
+        "Estado": "En_Camino"
+    },
+    {
+        "Numero": 109,
+        "Observacion": "Decoración",
+        "Cliente": {
+          "Nombre": "Jorge Sánchez",
+          "Telefono": "381-444999",
+          "Direccion": "Av. Córdoba 777",
+          "Referencia": "Casa blanca"
+        },
+        "Estado": "Entregado"
+    },
+    {
+        "Numero": 110,
+        "Observacion": "Juguetes",
+        "Cliente": {
+          "Nombre": "Luis Fernández",
+          "Telefono": "381-444777",
+          "Direccion": "Av. Corrientes 555",
+          "Referencia": "Casa dos pisos"
+        },
+        "Estado": "Pendiente"
+    },
+    {
+        "Numero": 111,
+        "Observacion": "Heladera",
+        "Cliente": {
+          "Nombre": "Carla Gómez",
+          "Telefono": "381-445111",
+          "Direccion": "Av. Belgrano 123",
+          "Referencia": "Casa amarilla"
+        },
+        "Estado": "Pendiente"
+    },
+    {
+        "Numero": 112,
+        "Observacion": "Zapatos",
+        "Cliente": {
+          "Nombre": "Diego Herrera",
+          "Telefono": "381-445222",
+          "Direccion": "San Martín 456",
+          "Referencia": "Esquina norte"
+        },
+        "Estado": "En_Camino"
+    },
+    {
+        "Numero": 113,
+        "Observacion": "Computadora",
+        "Cliente": {
+          "Nombre": "Valeria Molina",
+          "Telefono": "381-445333",
+          "Direccion": "Av. Sarmiento 789",
+          "Referencia": "Frente escuela"
+        },
+        "Estado": "Entregado"
+    },
+    {
+        "Numero": 114,
+        "Observacion": "Panadería",
+        "Cliente": {
+          "Nombre": "Hernán Pérez",
+          "Telefono": "381-445444",
+          "Direccion": "Av. Alem 321",
+          "Referencia": "Casa celeste"
+        },
+        "Estado": "Pendiente"
+    },
+    {
+        "Numero": 115,
+        "Observacion": "Herramientas",
+        "Cliente": {
+          "Nombre": "Laura Gutiérrez",
+          "Telefono": "381-445555",
+          "Direccion": "Ayacucho 654",
+          "Referencia": "Taller metal"
+        },
+        "Estado": "En_Camino"
+    },
+    {
+        "Numero": 116,
+        "Observacion": "Electrodomésticos",
+        "Cliente": {
+          "Nombre": "Martín Ruiz",
+          "Telefono": "381-445666",
+          "Direccion": "Av. Mitre 987",
+          "Referencia": "Frente hospital"
+        },
+        "Estado": "Entregado"
+    },
+    {
+        "Numero": 117,
+        "Observacion": "Reloj",
+        "Cliente": {
+          "Nombre": "Camila Vargas",
+          "Telefono": "381-445777",
+          "Direccion": "Av. América 741",
+          "Referencia": "Barrio norte"
+        },
+        "Estado": "Pendiente"
+    },
+    {
+        "Numero": 118,
+        "Observacion": "Muebles",
+        "Cliente": {
+          "Nombre": "Andrés Romero",
+          "Telefono": "381-445888",
+          "Direccion": "España 258",
+          "Referencia": "Casa esquina"
+        },
+        "Estado": "En_Camino"
+    },
+    {
+        "Numero": 119,
+        "Observacion": "Celular",
+        "Cliente": {
+          "Nombre": "Paula Castro",
+          "Telefono": "381-445999",
+          "Direccion": "Av. Mate de Luna 369",
+          "Referencia": "Casa grande"
+        },
+        "Estado": "Entregado"
+    },
+    {
+        "Numero": 120,
+        "Observacion": "Televisor",
+        "Cliente": {
+          "Nombre": "Ricardo López",
+          "Telefono": "381-446000",
+          "Direccion": "Av. Independencia 852",
+          "Referencia": "Frente farmacia"
+        },
+        "Estado": "Pendiente"
+    }
+]

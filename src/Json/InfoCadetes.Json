@@ -1,0 +1,26 @@
+[
+    {
+        "IdCadete" : 1,
+        "Nombre" : "Juan Perez",
+        "Telefono" : "381-0555111",
+        "Direccion" : "San Martin 123"
+    },
+    {
+        "IdCadete" : 2,
+        "Nombre" : "Maria Lopez",
+        "Telefono" : "381-0555222",
+        "Direccion" : "Belgrano 456"
+    },
+    {
+        "IdCadete" : 3,
+        "Nombre" : "Carlos Gomez",
+        "Telefono" : "381-0555444",
+        "Direccion" : "Av. Mitre 789"
+    },
+    {
+        "IdCadete" : 4,
+        "Nombre" : "Ana Martinez",
+        "Telefono" : "381-0555555",
+        "Direccion" : "Av. Rivadavia 101"
+    }
+]
